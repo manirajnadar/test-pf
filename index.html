@@ -1,4 +1,5 @@
-<!DOCTYPE html><html lang="en">
+<!DOCTYPE html>
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -7,72 +8,123 @@
   <meta name="keywords" content="PF Services, Pension Services, UAN Activation, KYC Update, PF Claim, Pension Claim, Name Change, Exit Date Updation, Grievance Registration" />
   <meta name="author" content="WE THREE GROUPS" />
   <title>WE THREE GROUPS - PF & Pension Services</title>
+  
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  
   <style>
-    body {
-      font-family: Arial, sans-serif;
+    * {
       margin: 0;
       padding: 0;
-      background: linear-gradient(to bottom right, #e6f0ff, #ffffff);
-      color: #222;
+      box-sizing: border-box;
     }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f7faff;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Navbar */
     header {
       background: #004080;
       color: white;
-      padding: 2rem;
+      padding: 1rem 2rem;
       text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
     }
     header h1 {
       margin: 0;
-      font-size: 2.5rem;
+      font-size: 2rem;
+      font-weight: 600;
     }
     header p {
-      margin: 0.5rem 0 0;
-      font-size: 1.2rem;
+      font-size: 1rem;
+      margin-top: 0.3rem;
+      opacity: 0.9;
     }
+
+    /* Section Layout */
     section {
-      padding: 3rem 1rem;
-      max-width: 900px;
+      padding: 4rem 1rem;
+      max-width: 1100px;
       margin: auto;
     }
     section h2 {
       color: #004080;
       text-align: center;
-      margin-bottom: 1.5rem;
+      margin-bottom: 2rem;
+      font-size: 1.8rem;
+      font-weight: 600;
+      position: relative;
     }
-    .about, .whychooseus, .services, .contact {
+    section h2::after {
+      content: "";
+      display: block;
+      width: 60px;
+      height: 4px;
+      background: #004080;
+      margin: 0.5rem auto 0;
+      border-radius: 2px;
+    }
+
+    /* Card Sections */
+    .card {
       background: white;
       border-radius: 12px;
       padding: 2rem;
       margin-bottom: 2rem;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+      transition: transform 0.3s, box-shadow 0.3s;
     }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    /* Lists */
     .services ul, .whychooseus ul {
       list-style: none;
       padding: 0;
     }
     .services li, .whychooseus li {
-      padding: 0.5rem 0;
+      padding: 0.6rem 0;
       border-bottom: 1px solid #eee;
+      font-size: 1rem;
     }
+    .services li:last-child, .whychooseus li:last-child {
+      border: none;
+    }
+
+    /* Contact Buttons */
     .contact a {
       display: inline-block;
       margin: 0.5rem;
-      padding: 0.75rem 1.5rem;
+      padding: 0.8rem 1.8rem;
       background: #004080;
       color: white;
       text-decoration: none;
-      border-radius: 6px;
+      border-radius: 8px;
+      font-weight: 500;
       transition: 0.3s;
     }
     .contact a:hover {
       background: #0066cc;
+      transform: scale(1.05);
     }
+
+    /* Footer */
     footer {
-      background: #004080;
+      background: #00264d;
       color: white;
       text-align: center;
-      padding: 1rem;
+      padding: 1.2rem;
+      font-size: 0.9rem;
     }
+
     /* Floating Buttons */
     .floating-buttons {
       position: fixed;
@@ -80,36 +132,44 @@
       right: 20px;
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 12px;
       z-index: 1000;
     }
     .floating-buttons a {
       background: #25d366;
       color: white;
-      padding: 12px 16px;
+      padding: 14px 16px;
       border-radius: 50%;
       text-align: center;
-      font-size: 20px;
-      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      font-size: 22px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
       text-decoration: none;
-      transition: 0.3s;
+      transition: transform 0.3s, opacity 0.3s;
     }
     .floating-buttons a.call {
       background: #004080;
     }
     .floating-buttons a:hover {
+      transform: scale(1.1);
       opacity: 0.9;
     }
   </style>
 </head>
 <body>
+  <!-- Navbar -->
   <header>
     <h1>WE THREE GROUPS</h1>
     <p>PF & Pension Services</p>
-  </header>  <section class="about">
+  </header>
+
+  <!-- About Us -->
+  <section class="about card">
     <h2>About Us</h2>
-    <p>We are a 7-year-old trusted company with more than <strong>3000+ happy customers</strong>. Over the years, we have helped individuals with hassle-free PF and Pension services including name changes, corrections, and claims. We are proud to have assisted in withdrawing over <strong>₹5 Crore+ PF & Pension amounts</strong>. Your trust is our strength, and your satisfaction is our success.</p>
-  </section>  <section class="whychooseus">
+    <p>We are a trusted company with <strong>7+ years of expertise</strong> and <strong>3000+ satisfied customers</strong>. We provide hassle-free PF and Pension services including claims, corrections, and updates. We have successfully assisted in withdrawing over <strong>₹5 Crore+ PF & Pension amounts</strong>. Your trust is our strength, and your satisfaction is our success.</p>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="whychooseus card">
     <h2>Why Choose Us?</h2>
     <ul>
       <li>✅ 7+ Years of Expertise</li>
@@ -118,7 +178,10 @@
       <li>✅ Hassle-Free Documentation Support</li>
       <li>✅ Fast, Reliable & Transparent Service</li>
     </ul>
-  </section>  <section class="services">
+  </section>
+
+  <!-- Services -->
+  <section class="services card">
     <h2>Our Services</h2>
     <ul>
       <li>UAN Activation</li>
@@ -134,15 +197,24 @@
       <li>Exit Date Updation</li>
       <li>Grievance Registration</li>
     </ul>
-  </section>  <section class="contact">
+  </section>
+
+  <!-- Contact -->
+  <section class="contact card">
     <h2>Contact Us</h2>
     <p>📞 Phone: <a href="tel:9833840279">9833840279</a></p>
     <p>📧 Email: <a href="mailto:wethreegroups2018@gmail.com">wethreegroups2018@gmail.com</a></p>
-    <a href="https://wa.me/919833840279" target="_blank">Chat on WhatsApp</a>
-    <a href="tel:9833840279">Call Us</a>
-  </section>  <footer>
+    <a href="https://wa.me/919833840279" target="_blank">💬 Chat on WhatsApp</a>
+    <a href="tel:9833840279">📞 Call Us</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
     <p>© 2025 WE THREE GROUPS. All rights reserved.</p>
-  </footer>  <!-- Floating Buttons -->  <div class="floating-buttons">
+  </footer>
+
+  <!-- Floating Buttons -->
+  <div class="floating-buttons">
     <a href="https://wa.me/919833840279" target="_blank">💬</a>
     <a href="tel:9833840279" class="call">📞</a>
   </div>
